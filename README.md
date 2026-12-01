@@ -31,7 +31,7 @@
 
 ## 📢 News
 
-- **[2026.07]** 🎉 Code and models released!
+- **[2026.12]** 🎉 Code and models released!
 - **[2026.05]** 📄 Paper 
 - **[2026.04]** 🚀 Initial release of VACE-FreeCus framework
 
